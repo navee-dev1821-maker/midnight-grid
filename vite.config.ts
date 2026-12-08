@@ -1,8 +1,8 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-export default defineConfig({
-  base: '/midnight-grid/',
+export default defineConfig(({ command }) => ({
+  base: command === 'build' ? '/midnight-grid/' : '/',
   plugins: [react()],
   build: {
     target: 'es2022',
@@ -14,4 +14,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));
