@@ -1,0 +1,10 @@
+{
+  "name": "MIDNIGHT GRID",
+  "short_name": "MIDNIGHT GRID",
+  "description": "Futuristic 3D Arcade Racing Game",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#050714",
+  "theme_color": "#00f0ff"
+}
